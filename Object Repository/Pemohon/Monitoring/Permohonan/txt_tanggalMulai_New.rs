@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>txt_tanggalMulai_New</name>
+   <tag></tag>
+   <elementGuidId>8a15b499-c179-4f9b-9b22-79143efe6fc4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.glyphicon.glyphicon-calendar</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div[3]/div/div/div/div[2]/div/div/div/div[2]/div/form/div/div[4]/div/span/button/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;&quot;i] >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>e91ccf99-4547-4f28-adeb-5ff859d4f4e9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>glyphicon glyphicon-calendar</value>
+      <webElementGuid>0e0bfec1-780c-4f56-a4c1-1664da0f9982</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;app-content ng-scope&quot;]/div[@class=&quot;app-content-body fade-in-up ng-scope&quot;]/div[@class=&quot;hbox hbox-auto-xs hbox-auto-sm ng-scope&quot;]/div[@class=&quot;col&quot;]/div[@class=&quot;wrapper-md&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-sm-12&quot;]/div[@class=&quot;panel panel-default&quot;]/div[@class=&quot;panel-body-a&quot;]/div[@class=&quot;row&quot;]/form[@class=&quot;ng-pristine ng-valid-required ng-valid-date-disabled ng-invalid ng-invalid-date&quot;]/div[@class=&quot;col-sm-12&quot;]/div[@class=&quot;form-group col-sm-4&quot;]/div[@class=&quot;input-group ng-scope&quot;]/span[@class=&quot;input-group-btn&quot;]/button[@class=&quot;btn btn-default&quot;]/i[@class=&quot;glyphicon glyphicon-calendar&quot;]</value>
+      <webElementGuid>435eab08-afbe-4b35-af54-eb2616c32ca4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div[3]/div/div/div/div[2]/div/div/div/div[2]/div/form/div/div[4]/div/span/button/i</value>
+      <webElementGuid>8f993f79-1af3-49ba-b4a3-46b1560a1541</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/button/i</value>
+      <webElementGuid>098eb3dc-59bb-4f10-a754-bdca84d1ae00</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

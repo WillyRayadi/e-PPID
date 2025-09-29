@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Anggota - Entri Permohonan - Input Instansi Kurang 10 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2de7b05a-d185-47fd-80e7-31e72c987848</testCaseGuid>
+</TestCaseEntity>

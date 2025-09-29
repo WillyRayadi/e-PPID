@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3. Anggota - Entri Keberatan - Rincian Informasi yang Diperlukan kurang dari 10 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c871ea2a-8263-48ef-b08b-3f0186cdad3b</testCaseGuid>
+</TestCaseEntity>

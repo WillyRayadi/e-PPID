@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KP - Entri Permohonan - Alasan Penggunaan Informasi Kurang dari 10 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8dcd2a05-582a-4110-a8ce-7b82d34d6db0</testCaseGuid>
+</TestCaseEntity>

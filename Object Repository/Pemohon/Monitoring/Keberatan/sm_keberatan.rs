@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>sm_keberatan</name>
+   <tag></tag>
+   <elementGuidId>5f0ad42b-4ca1-48ef-8d91-5efaa34c4c75</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[2]/div[2]/nav/ul/li[5]/ul/li[2]/a/span</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'Keberatan' or . = 'Keberatan')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>li.active > ul.nav.nav-sub.dk > li:nth-of-type(2) > a > span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Keberatan&quot;i] >> nth=2</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>ebc6cd1c-a021-4901-8e8c-f46cafc471c5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Keberatan</value>
+      <webElementGuid>0983c8bd-5114-4b57-a34f-fa97212486ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;app-aside hidden-xs bg-white&quot;]/nav[@class=&quot;navi clearfix ng-scope&quot;]/ul[@class=&quot;nav ng-scope&quot;]/li[@class=&quot;active&quot;]/ul[@class=&quot;nav nav-sub dk&quot;]/li[2]/a[1]/span[1]</value>
+      <webElementGuid>ca85aaf9-a794-4bef-b81d-4c10713f3da4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div[2]/nav/ul/li[5]/ul/li[2]/a/span</value>
+      <webElementGuid>c3206a7c-6708-4cb4-be37-55866ea6864e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Permohonan'])[3]/following::span[1]</value>
+      <webElementGuid>ee93041a-f091-4aee-9938-8b4d608e2603</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Monitoring'])[1]/following::span[2]</value>
+      <webElementGuid>2c94f215-0e58-4bc4-a59f-8a37c4fdf420</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dashboard'])[2]/preceding::span[1]</value>
+      <webElementGuid>0274eaa1-b84b-44e0-84d9-e453c67b04c2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selamat Datang di Aplikasi EPPID BPJS Kesehatan'])[1]/preceding::span[1]</value>
+      <webElementGuid>dadc470c-2f47-4840-8f15-a09c974dfbd3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[5]/ul/li[2]/a/span</value>
+      <webElementGuid>bef8252b-9c87-48df-a2f0-b0305e939948</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Keberatan' or . = 'Keberatan')]</value>
+      <webElementGuid>a472ccfb-f0e2-4169-a86b-702d471a359e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KP - Entri Keberatan - File Lebih dari 2 MB</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b3fbe96b-9dd2-45b5-8ef8-5ed2af903692</testCaseGuid>
+</TestCaseEntity>

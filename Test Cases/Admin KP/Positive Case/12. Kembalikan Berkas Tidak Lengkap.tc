@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>12. Kembalikan Berkas Tidak Lengkap</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f3ee1f1f-7dbc-4b91-aa7a-0303e61c5236</testCaseGuid>
+</TestCaseEntity>

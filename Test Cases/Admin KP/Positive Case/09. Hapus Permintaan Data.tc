@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>09. Hapus Permintaan Data</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0af51426-a42a-45a7-af2e-f6d8f04f3c1b</testCaseGuid>
+</TestCaseEntity>

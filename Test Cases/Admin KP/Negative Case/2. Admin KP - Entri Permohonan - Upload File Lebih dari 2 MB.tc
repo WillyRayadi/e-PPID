@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KP - Entri Permohonan - Upload File Lebih dari 2 MB</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3bb778cf-c43b-48e2-8248-552a5dfc7228</testCaseGuid>
+</TestCaseEntity>

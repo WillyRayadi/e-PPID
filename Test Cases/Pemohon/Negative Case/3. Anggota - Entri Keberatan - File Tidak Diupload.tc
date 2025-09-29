@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3. Anggota - Entri Keberatan - File Tidak Diupload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a44be653-fa66-403e-a5fc-fc1db7816f50</testCaseGuid>
+</TestCaseEntity>

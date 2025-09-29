@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3. Admin KR - Entri Permohonan - Rincian Informasi Kurang dari 10 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>baddbd14-e791-4836-a789-82086464af36</testCaseGuid>
+</TestCaseEntity>

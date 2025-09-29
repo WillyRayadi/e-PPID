@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KP - Entri Keberatan - File Tidak Diupload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b62b87fd-110c-4c64-886f-28bf8f18bcd4</testCaseGuid>
+</TestCaseEntity>

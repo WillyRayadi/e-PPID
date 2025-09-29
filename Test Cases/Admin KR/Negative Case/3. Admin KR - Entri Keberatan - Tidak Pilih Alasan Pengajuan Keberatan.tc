@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3. Admin KR - Entri Keberatan - Tidak Pilih Alasan Pengajuan Keberatan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fbdfe5a3-530f-48d3-83e2-085097ac7825</testCaseGuid>
+</TestCaseEntity>

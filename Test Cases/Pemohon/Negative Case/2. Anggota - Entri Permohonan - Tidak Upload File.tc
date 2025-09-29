@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Anggota - Entri Permohonan - Tidak Upload File</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>783a2fbc-006d-4eb6-853a-c8e0b6dd9ac3</testCaseGuid>
+</TestCaseEntity>

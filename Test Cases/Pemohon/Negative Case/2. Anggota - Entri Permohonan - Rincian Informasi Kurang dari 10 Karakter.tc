@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Anggota - Entri Permohonan - Rincian Informasi Kurang dari 10 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>61f4874a-afd3-4548-aa4f-ffc0385b90e5</testCaseGuid>
+</TestCaseEntity>

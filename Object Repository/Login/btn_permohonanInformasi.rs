@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_permohonanInformasi</name>
+   <tag></tag>
+   <elementGuidId>d22be267-7bca-441a-ac81-d6ff199e948d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//button[@class = 'btn btn-md btn-primary' and (text() = 'Permohonan Informasi' or . = 'Permohonan Informasi')]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div[3]/div/div/div/div/div/div[2]/div/button</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.btn.btn-md.btn-primary</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>814ec414-41bb-4524-aaae-896aaae58111</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-md btn-primary</value>
+      <webElementGuid>c91e7bf0-3086-4d68-959f-fe41d224c388</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ng-click</name>
+      <type>Main</type>
+      <value>modallogin()</value>
+      <webElementGuid>1f1ac636-9830-4357-868f-eee7c12cc857</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Permohonan Informasi</value>
+      <webElementGuid>361407d4-6edb-4305-b497-86dc67eea7eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;app-content ng-scope&quot;]/div[@class=&quot;app-content-body fade-in-up ng-scope&quot;]/div[@class=&quot;hbox hbox-auto-xs hbox-auto-sm ng-scope&quot;]/div[@class=&quot;col&quot;]/div[@class=&quot;bg-light lter b-b wrapper-md&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-sm-6 text-right hidden-xs&quot;]/div[@class=&quot;inline m-r text-left&quot;]/button[@class=&quot;btn btn-md btn-primary&quot;]</value>
+      <webElementGuid>49040786-e2fe-4a3c-b3c7-41536223febd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div[3]/div/div/div/div/div/div[2]/div/button</value>
+      <webElementGuid>5e8f41ce-e687-4309-8561-f30763c5aab3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selamat Datang di Aplikasi EPPID BPJS Kesehatan'])[1]/following::button[1]</value>
+      <webElementGuid>e0792186-e997-4d1b-ac30-f028016abf39</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Beranda'])[2]/following::button[1]</value>
+      <webElementGuid>2ec66901-3d50-46e8-8a6a-4684129eaef2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tunggu sebentar...'])[1]/preceding::button[1]</value>
+      <webElementGuid>b87c83e9-8a35-4b77-8ffa-6a04dc823009</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selamat Datang di Layanan ePPID BPJS Kesehatan'])[1]/preceding::button[1]</value>
+      <webElementGuid>e9be1615-512d-4694-b1a0-656e437185b5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Permohonan Informasi']/parent::*</value>
+      <webElementGuid>5ff15f17-6dfe-4a01-898d-c6f1d6dcaabb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/button</value>
+      <webElementGuid>e082faa0-693b-421d-97b4-5e086dcb1448</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[(text() = 'Permohonan Informasi' or . = 'Permohonan Informasi')]</value>
+      <webElementGuid>b12d0c67-9bc4-4e55-8e62-aec8ee2b9c18</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

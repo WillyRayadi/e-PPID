@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KP - Entri Permohonan - Tidak Upload File</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>32af0dce-73a7-40ec-903d-5056cf4438e9</testCaseGuid>
+</TestCaseEntity>

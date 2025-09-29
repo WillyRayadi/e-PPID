@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Anggota - Entri Permohonan - Alasan Penggunaan Informasi Kurang dari 10 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9ea9dbb4-e20d-43ae-a84e-b3cc023ae953</testCaseGuid>
+</TestCaseEntity>

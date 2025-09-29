@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>instansi</name>
+   <tag></tag>
+   <elementGuidId>f7b43ba6-174b-4595-a1bc-8c9ba8c70d19</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div[3]/div/div/div/div/div/div/div/div[2]/form/div[2]/div[3]/div/ul/li/div[4]/a/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.ui-select-choices-row.ng-scope.active > a.ui-select-choices-row-inner > div.ng-binding.ng-scope</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>8f949132-7f4c-42b0-81f7-f1d4315abbe1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ng-bind-html</name>
+      <type>Main</type>
+      <value>asd.description | highlight: $select.search</value>
+      <webElementGuid>476fad64-f340-4128-a5e6-8b9c11b1025f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ng-binding ng-scope</value>
+      <webElementGuid>20ac00ee-f464-4c30-a821-9cefa62620c6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Instansi</value>
+      <webElementGuid>e9233ee5-9998-463d-b831-5b8863b1f480</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;app-content ng-scope&quot;]/div[@class=&quot;app-content-body fade-in-up ng-scope&quot;]/div[@class=&quot;hbox hbox-auto-xs hbox-auto-sm ng-scope&quot;]/div[@class=&quot;col&quot;]/div[@class=&quot;wrapper-md&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-sm-12&quot;]/div[@class=&quot;panel panel-default&quot;]/div[@class=&quot;panel-body&quot;]/form[@class=&quot;form-validation ng-valid-pattern ng-valid-maxlength ng-invalid ng-invalid-required ng-valid-email ng-dirty ng-valid-parse ng-valid-minlength&quot;]/div[@class=&quot;form-group pull-in clearfix&quot;]/div[@class=&quot;col-sm-4&quot;]/div[@class=&quot;ui-select-bootstrap dropdown ng-invalid ng-invalid-required open&quot;]/ul[@class=&quot;ui-select-choices ui-select-choices-content dropdown-menu ng-scope&quot;]/li[@class=&quot;ui-select-choices-group&quot;]/div[@class=&quot;ui-select-choices-row ng-scope active&quot;]/a[@class=&quot;ui-select-choices-row-inner&quot;]/div[@class=&quot;ng-binding ng-scope&quot;]</value>
+      <webElementGuid>aca55595-b24e-49bb-97fc-4746578f0b09</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div[3]/div/div/div/div/div/div/div/div[2]/form/div[2]/div[3]/div/ul/li/div[4]/a/div</value>
+      <webElementGuid>3e9f3260-531b-436f-a799-5684fec0ce9e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Perorangan'])[1]/following::div[2]</value>
+      <webElementGuid>74c0183e-4ac1-44a0-9f61-f469c9ae7ece</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Select'])[1]/following::div[6]</value>
+      <webElementGuid>165b7de9-3829-4279-a9a0-1395383ab7f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Skripsi/Thesis/Disertasi atau penilaian lainnya'])[1]/preceding::div[1]</value>
+      <webElementGuid>4bec3f87-d6cf-4c3b-ba7f-ee38d78c5749</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tunggu sebentar...'])[1]/preceding::div[18]</value>
+      <webElementGuid>39dc12b6-3bf0-4512-91da-39d3e80021e3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/a/div</value>
+      <webElementGuid>49c4f3c8-205e-4d8c-9d26-ff9ff0cb5da0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Instansi' or . = 'Instansi')]</value>
+      <webElementGuid>f6b31d66-2d72-4582-886a-de5ef62e5284</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

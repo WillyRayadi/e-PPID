@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>ta_alasanPenggunaanInformasi</name>
+   <tag></tag>
+   <elementGuidId>7f79cccb-521f-474e-b72f-b7c82e70f548</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#taTextElement5037799695615026 > p</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>/html/body/div[7]/div/div/div[2]/form/div/div/div[4]/div[2]/div/div[2]/div[3]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#taTextElement5037799695615026 >> internal:text=&quot;TEST TEST ETST TEST&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>38a4673b-4fa6-4cc3-bbc3-eda29075242c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>TEST TEST ETST TEST</value>
+      <webElementGuid>ab531b85-412b-49be-bdc7-d416a706c52f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;taTextElement5037799695615026&quot;)/p[1]</value>
+      <webElementGuid>be061f6f-1c3d-46f6-8e7d-23b331a735e9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='taTextElement5037799695615026']/p</value>
+      <webElementGuid>23199cdf-b02f-4b31-80a2-fbdd371737f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='pre'])[5]/following::p[1]</value>
+      <webElementGuid>6b8d496f-cac0-4415-ab8a-de75a5ea812f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='P'])[5]/following::p[1]</value>
+      <webElementGuid>4625d315-0958-4ed8-b1ee-dee40aeb3928</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='** .pdf &lt; 2Mb'])[7]/preceding::p[1]</value>
+      <webElementGuid>3265b34d-4064-4554-b96b-4a2590d32b67</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div[2]/div/div[2]/div[3]/p</value>
+      <webElementGuid>5bf64312-ad9e-4e12-8402-a0988dfb6c30</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'TEST TEST ETST TEST' or . = 'TEST TEST ETST TEST')]</value>
+      <webElementGuid>ac5b1ad7-ebd7-4d5f-ae2d-fe7b8977bb75</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

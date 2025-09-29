@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KC - Entri Permohonan - Input Instansi Kurang 10 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d11c1256-f53e-4fd8-b5cb-f594ba721484</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KP - Entri Permohonan - Jenis Permohonan Tidak Dipilih</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c22594f1-5e1d-4d60-b19b-60fe5a0cdcb1</testCaseGuid>
+</TestCaseEntity>

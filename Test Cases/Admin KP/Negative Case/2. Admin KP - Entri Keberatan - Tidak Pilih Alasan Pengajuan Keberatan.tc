@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KP - Entri Keberatan - Tidak Pilih Alasan Pengajuan Keberatan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a453f708-3400-40e4-8ebf-3dc0615eb520</testCaseGuid>
+</TestCaseEntity>

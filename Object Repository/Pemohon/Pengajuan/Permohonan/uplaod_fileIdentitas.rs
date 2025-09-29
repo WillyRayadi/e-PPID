@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>uplaod_fileIdentitas</name>
+   <tag></tag>
+   <elementGuidId>3c8f9ef4-3bd3-408a-b0f0-7d1da8fd31bb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id=&quot;app&quot;]/div[3]/div/div/div/div[1]/div/div/div/div[2]/form/any/div/div/div[3]/div[1]/div/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>aac73f81-3b6d-46e7-8714-97ff0c35f8d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>for</name>
+      <type>Main</type>
+      <value>filestyle-0</value>
+      <webElementGuid>0d01e759-6f9e-4e2e-bec8-695069725424</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-default </value>
+      <webElementGuid>c735931d-f2a1-4e7f-a01c-a034cd178907</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Choose file</value>
+      <webElementGuid>cf0b011c-3f51-429d-8fdc-d495d5efdb87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;app-content ng-scope&quot;]/div[@class=&quot;app-content-body fade-in-up ng-scope&quot;]/div[@class=&quot;hbox hbox-auto-xs hbox-auto-sm ng-scope&quot;]/div[@class=&quot;col&quot;]/div[@class=&quot;wrapper-md&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-sm-12&quot;]/div[@class=&quot;panel panel-default&quot;]/div[@class=&quot;panel-body&quot;]/form[@class=&quot;form-validation ng-valid-pattern ng-valid-maxlength ng-valid-email ng-dirty ng-valid-parse ng-invalid ng-invalid-required ng-valid-minlength&quot;]/any[1]/div[@class=&quot;panel panel-default panel-body ng-scope&quot;]/div[@class=&quot;ng-scope&quot;]/div[@class=&quot;form-group pull-in clearfix ng-scope&quot;]/div[@class=&quot;col-sm-6&quot;]/div[@class=&quot;bootstrap-filestyle input-group&quot;]/span[@class=&quot;group-span-filestyle input-group-btn&quot;]/label[@class=&quot;btn btn-default&quot;]</value>
+      <webElementGuid>819e8183-1544-4774-a042-1817ef2b0139</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div[3]/div/div/div/div/div/div/div/div[2]/form/any/div/div/div[3]/div/div/span/label</value>
+      <webElementGuid>67e57768-b068-4eb6-9952-b721ef3ec3aa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='* .pdf &lt; 2Mb'])[1]/following::label[1]</value>
+      <webElementGuid>e0e644c3-b496-47ba-a211-5e2395e4a276</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='* .pdf &lt; 2Mb'])[2]/preceding::label[1]</value>
+      <webElementGuid>ea17e873-8427-47d1-8b59-8874522e95c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Choose file']/parent::*</value>
+      <webElementGuid>0c077556-2d30-4050-ba50-df7696a4b119</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/label</value>
+      <webElementGuid>d4aaa3a6-fbe0-4ec8-8391-158e59076b29</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = ' Choose file' or . = ' Choose file')]</value>
+      <webElementGuid>9f626086-6187-41b4-8085-862bc49d5d67</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

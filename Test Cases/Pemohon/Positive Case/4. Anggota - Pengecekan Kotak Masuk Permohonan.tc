@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>4. Anggota - Pengecekan Kotak Masuk Permohonan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>75ca43f8-2550-41e9-ab4a-8bfb813b94b7</testCaseGuid>
+</TestCaseEntity>

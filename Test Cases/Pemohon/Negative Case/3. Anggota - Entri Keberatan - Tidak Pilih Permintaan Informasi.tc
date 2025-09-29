@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3. Anggota - Entri Keberatan - Tidak Pilih Permintaan Informasi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2537fec4-fdf9-4a52-97f4-456c65bf22b3</testCaseGuid>
+</TestCaseEntity>

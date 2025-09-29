@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Admin KC - Entri Permohonan - Tidak Upload File</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>68124261-f00b-4693-90e8-c908c21e8cdc</testCaseGuid>
+</TestCaseEntity>

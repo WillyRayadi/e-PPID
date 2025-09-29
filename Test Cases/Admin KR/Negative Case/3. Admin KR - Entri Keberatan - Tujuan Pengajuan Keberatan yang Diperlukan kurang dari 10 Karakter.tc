@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3. Admin KR - Entri Keberatan - Tujuan Pengajuan Keberatan yang Diperlukan kurang dari 10 Karakter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c66ef434-bf5f-4a91-8e34-f4221505faf5</testCaseGuid>
+</TestCaseEntity>

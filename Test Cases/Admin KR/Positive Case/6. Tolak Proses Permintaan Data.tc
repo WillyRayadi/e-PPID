@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>6. Tolak Proses Permintaan Data</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1006e055-a092-4492-82b1-595c1b661fcc</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'https://qc167.bpjs-kesehatan.go.id/eppid/#/home/beranda'</initValue>
+      <name>url</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'0001261000012'</initValue>
+      <name>pemohon</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'admin'</initValue>
+      <name>adminPusat</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'azis88'</initValue>
+      <name>adminRegional</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'karawang'</initValue>
+      <name>adminCabang</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'Qwerty1!'</initValue>
+      <name>password</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>bypass</description>
+      <initValue>'a'</initValue>
+      <name>captcha</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'C:\\Users\\Asani\\Documents\\GitHub\\BPJS - EPPID Final\\Data Files\\FileUpload.pdf'</initValue>
+      <name>uploadFile</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>''</initValue>
+      <name>noPermintaan</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>''</initValue>
+      <name>noRegisterKeberatan</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'C:\\Users\\Asani\\Documents\\GitHub\\BPJS - EPPID Final\\Data Files\\FileUploadNegative.pdf'</initValue>
+      <name>uploadFileNegative</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'C:\\Users\\Asani\\Documents\\GitHub\\BPJS - EPPID Final\\Data Files\\FileUpload.pdf'</initValue>
+      <name>uploadFilePositive</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>
